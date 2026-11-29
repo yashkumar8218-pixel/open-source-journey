@@ -13,3 +13,9 @@ the world of open source.
 - Contribute to real projects.
 - Participate in GSoC.
 - Become a better developer.
+## What I learned today
+
+- I installed and configured Git.
+- I created my first GitHub repository.
+- I learned how to clone a repository.
+- I am learning to contribute to open source.
